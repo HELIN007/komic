@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/版本-2.0.2-blue" alt="Version"/>
+  <img src="https://img.shields.io/badge/版本-2.0.3-blue" alt="Version"/>
   <img src="https://img.shields.io/badge/平台-Android-green" alt="Platform"/>
   <img src="https://img.shields.io/badge/架构-arm64--v8a-orange" alt="Architecture"/>
   <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin" alt="Kotlin"/>
